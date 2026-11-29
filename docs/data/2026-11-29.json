@@ -1,0 +1,125 @@
+{
+  "overview": "模型调用暂不可用，本期保留原始条目供人工筛选。",
+  "sections": [
+    {
+      "name": "今日关键变化",
+      "items": [
+        {
+          "title": "Airgap MCP on Mcprush",
+          "url": "https://mcprush.com/dhruvil-codes/airgap-mcp",
+          "source": "Hacker News",
+          "summary": "Airgap MCP on Mcprush",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "Finish engineering – the half AI doesn't make cheap",
+          "url": "https://roderick.dev/writing/2026-11-28-finish-engineering/",
+          "source": "Hacker News",
+          "summary": "Finish engineering – the half AI doesn't make cheap",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "Show HN: Appstore for your AI (that also checks for malware)",
+          "url": "https://calyban.com/",
+          "source": "Hacker News",
+          "summary": "Show HN: Appstore for your AI (that also checks for malware)",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        }
+      ]
+    },
+    {
+      "name": "工程实践",
+      "items": [
+        {
+          "title": "DeepMind chief says recent leap in AI capabilities is from self-improvement",
+          "url": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1",
+          "source": "Hacker News",
+          "summary": "DeepMind chief says recent leap in AI capabilities is from self-improvement",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "Evolving Profile – Local-First AI Memory OS for Claude Code and Codex",
+          "url": "https://github.com/ccygod/evolving-profile",
+          "source": "Hacker News",
+          "summary": "Evolving Profile – Local-First AI Memory OS for Claude Code and Codex",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "Human tutors beat AI at difficult maths teaching",
+          "url": "https://www.bbc.com/news/articles/c6pw47q19kngo",
+          "source": "Hacker News",
+          "summary": "Human tutors beat AI at difficult maths teaching",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        }
+      ]
+    },
+    {
+      "name": "学习优先级",
+      "items": [
+        {
+          "title": "Beyond the AI Black Box (AnjouRan)",
+          "url": "https://github.com/anjou1975ran-gif/LIHUO-LOCALITY-001",
+          "source": "Hacker News",
+          "summary": "Beyond the AI Black Box (AnjouRan)",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "Code-driven AI illustrations more useful than images from dedicated image models",
+          "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+          "source": "Hacker News",
+          "summary": "Code-driven AI illustrations more useful than images from dedicated image models",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "FLEY AI Web Version",
+          "url": "https://fleyaiweb.netlify.app/",
+          "source": "Hacker News",
+          "summary": "FLEY AI Web Version",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        }
+      ]
+    },
+    {
+      "name": "职业信号",
+      "items": [
+        {
+          "title": "I built my own sovereign AI infrastructure (Nexus/Forge/Nercel)",
+          "url": "https://github.com/Aissamohammedi88/narcel-v15-forge/tree/main",
+          "source": "Hacker News",
+          "summary": "I built my own sovereign AI infrastructure (Nexus/Forge/Nercel)",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "Learning Smalltalk with AI after reading a 1981 paper",
+          "url": "https://www.cs.virginia.edu/~evans/cs655/readings/smalltalk.html",
+          "source": "Hacker News",
+          "summary": "Learning Smalltalk with AI after reading a 1981 paper",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        }
+      ]
+    }
+  ],
+  "degraded": true
+}
