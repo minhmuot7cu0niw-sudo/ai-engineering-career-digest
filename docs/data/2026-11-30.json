@@ -1,0 +1,125 @@
+{
+  "overview": "模型调用暂不可用，本期保留原始条目供人工筛选。",
+  "sections": [
+    {
+      "name": "今日关键变化",
+      "items": [
+        {
+          "title": "I Build Engines Before I Build AI Agents？",
+          "url": "https://www.reddit.com/r/AI_Agents/comments/1y7oaqc/why_i_build_engines_before_i_build_ai_agents/",
+          "source": "Hacker News",
+          "summary": "I Build Engines Before I Build AI Agents？",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "Show HN: MinGent – A supply-chain-resistant AI agent for Windows",
+          "url": "https://mingent.org/",
+          "source": "Hacker News",
+          "summary": "Show HN: MinGent – A supply-chain-resistant AI agent for Windows",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "Acorn – earn money running AI jobs on your Mac",
+          "url": "https://acorncompute.com/",
+          "source": "Hacker News",
+          "summary": "Acorn – earn money running AI jobs on your Mac",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        }
+      ]
+    },
+    {
+      "name": "工程实践",
+      "items": [
+        {
+          "title": "Winning Comma AI's PCB Golf Contest",
+          "url": "https://anasmalas.com/7999/",
+          "source": "Hacker News",
+          "summary": "Winning Comma AI's PCB Golf Contest",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "Full water bottles may soon pass US airport security",
+          "url": "https://www.executivetraveller.com/tsa-precheck-full-water-bottles",
+          "source": "Hacker News",
+          "summary": "Full water bottles may soon pass US airport security",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "I built a open source firewall for AI agents because prompts aren't security",
+          "url": "https://quaspar.com/technologies/charavyuha",
+          "source": "Hacker News",
+          "summary": "I built a open source firewall for AI agents because prompts aren't security",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        }
+      ]
+    },
+    {
+      "name": "学习优先级",
+      "items": [
+        {
+          "title": "TypeFlow – Your AI-Powered Keyboard and Writing Assistant",
+          "url": "https://apps.apple.com/in/app/typeflow-ai-keyboard-writer/id6478379763",
+          "source": "Hacker News",
+          "summary": "TypeFlow – Your AI-Powered Keyboard and Writing Assistant",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "AI and the Burden of Thinking",
+          "url": "https://journal.nyphilosophy.org/p/ai-and-the-burden-of-thinking",
+          "source": "Hacker News",
+          "summary": "AI and the Burden of Thinking",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "Show HN: Sibuna – A FOSS easy clustered load balancer to protect from AI bots",
+          "url": "https://github.com/insanai/sibuna",
+          "source": "Hacker News",
+          "summary": "Show HN: Sibuna – A FOSS easy clustered load balancer to protect from AI bots",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        }
+      ]
+    },
+    {
+      "name": "职业信号",
+      "items": [
+        {
+          "title": "Show HN: InkFolio – Handwritten notes app with AI for iPad and iPhone",
+          "url": "https://apps.apple.com/us/app/inkfolio-handwritten-notes/id6830744573",
+          "source": "Hacker News",
+          "summary": "Show HN: InkFolio – Handwritten notes app with AI for iPad and iPhone",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "We Built an AI Coworker at YC That You Can Use for Free [video]",
+          "url": "https://www.youtube.com/watch?v=2e0fJekCBxk",
+          "source": "Hacker News",
+          "summary": "We Built an AI Coworker at YC That You Can Use for Free [video]",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        }
+      ]
+    }
+  ],
+  "degraded": true
+}
