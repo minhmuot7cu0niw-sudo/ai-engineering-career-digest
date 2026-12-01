@@ -1,0 +1,125 @@
+{
+  "overview": "模型调用暂不可用，本期保留原始条目供人工筛选。",
+  "sections": [
+    {
+      "name": "今日关键变化",
+      "items": [
+        {
+          "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+          "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+          "source": "Hacker News",
+          "summary": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "AI Agents and the End of the 8-to-5 Workday: Work as a Stream",
+          "url": "https://mister99.dev/essay/the-stream-of-consciousness/",
+          "source": "Hacker News",
+          "summary": "AI Agents and the End of the 8-to-5 Workday: Work as a Stream",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "Designing functions for AI isn't the same as designing them for humans",
+          "url": "https://www.nijho.lt/post/designing-functions-for-ai/",
+          "source": "Hacker News",
+          "summary": "Designing functions for AI isn't the same as designing them for humans",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        }
+      ]
+    },
+    {
+      "name": "工程实践",
+      "items": [
+        {
+          "title": "Show HN: Kumoss – open-source AI assistant for day-2 OpenTofu and Terraform",
+          "url": "https://github.com/InditexTech/kumoss/tree/main",
+          "source": "Hacker News",
+          "summary": "Show HN: Kumoss – open-source AI assistant for day-2 OpenTofu and Terraform",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "Show HN: GoModel – an open-source AI gateway – LiteLLM alternative",
+          "url": "https://gomodel.enterpilot.io/",
+          "source": "Hacker News",
+          "summary": "Show HN: GoModel – an open-source AI gateway – LiteLLM alternative",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "AI is now the biggest threat to global finance",
+          "url": "https://www.ft.com/content/2775844a-b8ee-408f-86a4-48e642521202",
+          "source": "Hacker News",
+          "summary": "AI is now the biggest threat to global finance",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        }
+      ]
+    },
+    {
+      "name": "学习优先级",
+      "items": [
+        {
+          "title": "Show HN: Aamt – a single-file AI format that runs locally and repairs itself",
+          "url": "https://github.com/wwhitehead/aamt",
+          "source": "Hacker News",
+          "summary": "Show HN: Aamt – a single-file AI format that runs locally and repairs itself",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "Advent of AI Slop 2026",
+          "url": "https://advent-of-slop.quesma.com/",
+          "source": "Hacker News",
+          "summary": "Advent of AI Slop 2026",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "US judge balks at lawyer using AI to answer questions in court",
+          "url": "https://www.reuters.com/legal/litigation/us-judge-balks-lawyer-using-ai-answer-questions-court-2026-11-30/",
+          "source": "Hacker News",
+          "summary": "US judge balks at lawyer using AI to answer questions in court",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        }
+      ]
+    },
+    {
+      "name": "职业信号",
+      "items": [
+        {
+          "title": "Show HN: Coderot – AI share and complexity over time for any GitHub repo",
+          "url": "https://coderot.ai/",
+          "source": "Hacker News",
+          "summary": "Show HN: Coderot – AI share and complexity over time for any GitHub repo",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "Show HN: Daily-checked prices of 105 AI agent sandboxes",
+          "url": "https://aisandboxhunt.com/price-history",
+          "source": "Hacker News",
+          "summary": "Show HN: Daily-checked prices of 105 AI agent sandboxes",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        }
+      ]
+    }
+  ],
+  "degraded": true
+}
