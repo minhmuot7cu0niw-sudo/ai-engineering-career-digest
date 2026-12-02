@@ -1,0 +1,125 @@
+{
+  "overview": "模型调用暂不可用，本期保留原始条目供人工筛选。",
+  "sections": [
+    {
+      "name": "今日关键变化",
+      "items": [
+        {
+          "title": "Show HN: PayWords – Cut HTTP 402 AI fees from 30¢ to $0.0077 per 1k calls",
+          "url": "https://newsatoshi.org/paywords/",
+          "source": "Hacker News",
+          "summary": "Show HN: PayWords – Cut HTTP 402 AI fees from 30¢ to $0.0077 per 1k calls",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "Show HN: Cubicle – A pixel-art office where AI agents work on your repo",
+          "url": "https://github.com/JustVugg/cubicle",
+          "source": "Hacker News",
+          "summary": "Show HN: Cubicle – A pixel-art office where AI agents work on your repo",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "Meta Nears Deal to Lease AI Chips from Google-Blackstone Venture",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-02/meta-nears-deal-to-lease-ai-chips-from-google-blackstone-venture",
+          "source": "Hacker News",
+          "summary": "Meta Nears Deal to Lease AI Chips from Google-Blackstone Venture",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        }
+      ]
+    },
+    {
+      "name": "工程实践",
+      "items": [
+        {
+          "title": "Show HN: Sample-incident-response-agent, open-source AI agent from AWS CIRT",
+          "url": "https://github.com/aws-samples/sample-incident-response-agent",
+          "source": "Hacker News",
+          "summary": "Show HN: Sample-incident-response-agent, open-source AI agent from AWS CIRT",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "Smuggling, leasing and stockpiling: how China sneaks in banned AI chips",
+          "url": "https://www.theguardian.com/world/2026/dec/02/how-china-smuggles-in-banned-ai-chips-nvidia-us-export-controls",
+          "source": "Hacker News",
+          "summary": "Smuggling, leasing and stockpiling: how China sneaks in banned AI chips",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "The demand for frontier intelligence",
+          "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+          "source": "OpenAI",
+          "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        }
+      ]
+    },
+    {
+      "name": "学习优先级",
+      "items": [
+        {
+          "title": "vscode-v1.0.1: fix(tui): reload textarea keybindings live (#66127)",
+          "url": "https://github.com/anomalyco/opencode/releases/tag/vscode-v1.0.1",
+          "source": "GitHub Release: anomalyco/opencode",
+          "summary": "<p>Co-authored-by: Dan Smolsky <a href=\"mailto:dannysmo@gmail.com\">dannysmo@gmail.com</a></p>",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "20s keystroke-biometric kill-switch for AI agents",
+          "url": "https://claude.ai/artifact/B2dK9UtdBm5rQq72wHcqen",
+          "source": "Hacker News",
+          "summary": "20s keystroke-biometric kill-switch for AI agents",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "Bayer CEO Anderson says AI will not revolutionize medicine overnight",
+          "url": "https://www.reuters.com/world/bayer-ceo-anderson-says-ai-will-not-overnight-revolutionize-medicine-2026-12-02/",
+          "source": "Hacker News",
+          "summary": "Bayer CEO Anderson says AI will not revolutionize medicine overnight",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        }
+      ]
+    },
+    {
+      "name": "职业信号",
+      "items": [
+        {
+          "title": "Show HN: OpenBridge (WIP) – Local Python Tool for AI Controls on TV and Watch",
+          "url": "https://github.com/toskaman/openbridge",
+          "source": "Hacker News",
+          "summary": "Show HN: OpenBridge (WIP) – Local Python Tool for AI Controls on TV and Watch",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "Amazon's Trainium3SR, Trainium4, Graviton5, and Nitro v7 Explained",
+          "url": "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip",
+          "source": "Hacker News",
+          "summary": "Amazon's Trainium3SR, Trainium4, Graviton5, and Nitro v7 Explained",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        }
+      ]
+    }
+  ],
+  "degraded": true
+}
