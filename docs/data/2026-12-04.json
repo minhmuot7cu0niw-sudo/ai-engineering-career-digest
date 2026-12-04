@@ -1,0 +1,125 @@
+{
+  "overview": "模型调用暂不可用，本期保留原始条目供人工筛选。",
+  "sections": [
+    {
+      "name": "今日关键变化",
+      "items": [
+        {
+          "title": "Mixpanel: AI agent now run more queries than humans do",
+          "url": "https://mixpanel.com/blog/agent-vs-human-queries/",
+          "source": "Hacker News",
+          "summary": "Mixpanel: AI agent now run more queries than humans do",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "RSI Bench: Measuring Whether AI Agents Can Improve Themselves",
+          "url": "https://labs.scale.com/blog/rsi-bench",
+          "source": "Hacker News",
+          "summary": "RSI Bench: Measuring Whether AI Agents Can Improve Themselves",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "Assay: A monthly overlay journal for AIxScience",
+          "url": "https://assay.pub/",
+          "source": "Hacker News",
+          "summary": "Assay: A monthly overlay journal for AIxScience",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        }
+      ]
+    },
+    {
+      "name": "工程实践",
+      "items": [
+        {
+          "title": "Show HN: Collect and triage feedback from users and AI agents",
+          "url": "https://mostlovedproduct.com/",
+          "source": "Hacker News",
+          "summary": "Show HN: Collect and triage feedback from users and AI agents",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "Why Salesforce stopped reporting AI revenue",
+          "url": "https://www.semafor.com/article/12/03/2026/why-salesforce-stopped-reporting-ai-revenue",
+          "source": "Hacker News",
+          "summary": "Why Salesforce stopped reporting AI revenue",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "WEF: AI to create 217M jobs, destroy 128M by 2032 [pdf]",
+          "url": "https://reports.weforum.org/docs/WEF_Future_of_Jobs_Report_2027.pdf",
+          "source": "Hacker News",
+          "summary": "WEF: AI to create 217M jobs, destroy 128M by 2032 [pdf]",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        }
+      ]
+    },
+    {
+      "name": "学习优先级",
+      "items": [
+        {
+          "title": "From Brisbane to Brimbank – Israeli AI in operation at public swimming pools",
+          "url": "https://www.deepcutnews.com/p/from-brisbane-to-brimbank-israeli",
+          "source": "Hacker News",
+          "summary": "From Brisbane to Brimbank – Israeli AI in operation at public swimming pools",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "Agents from 4 AI lab work together to slain ender dragon",
+          "url": "https://www.kipiiler.me/blog/seven-agents-one-dragon",
+          "source": "Hacker News",
+          "summary": "Agents from 4 AI lab work together to slain ender dragon",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "DoorDash says customer data was accessed in AI-assisted cybersecurity breach",
+          "url": "https://www.cbc.ca/news/canada/doordash-cyberattack-personal-info-accessed-9.7447175",
+          "source": "Hacker News",
+          "summary": "DoorDash says customer data was accessed in AI-assisted cybersecurity breach",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        }
+      ]
+    },
+    {
+      "name": "职业信号",
+      "items": [
+        {
+          "title": "Ped-Bench: Best AI agent scores 39% on real engineering design tasks",
+          "url": "https://www.pedbench.com",
+          "source": "Hacker News",
+          "summary": "Ped-Bench: Best AI agent scores 39% on real engineering design tasks",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "AI is upending everything we knew about data security",
+          "url": "https://www.rnz.co.nz/news/world/2995197/don-t-panic-but-this-is-not-a-drill-ai-is-upending-everything-we-knew-about-data-security",
+          "source": "Hacker News",
+          "summary": "AI is upending everything we knew about data security",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        }
+      ]
+    }
+  ],
+  "degraded": true
+}
