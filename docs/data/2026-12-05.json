@@ -1,0 +1,125 @@
+{
+  "overview": "模型调用暂不可用，本期保留原始条目供人工筛选。",
+  "sections": [
+    {
+      "name": "今日关键变化",
+      "items": [
+        {
+          "title": "Major Gas Retailers Facing Class Action over AI-Based Price-Fixing Scheme",
+          "url": "https://www.classaction.org/news/kalibrate-lawsuit-major-gas-retailers-facing-class-action-over-alleged-ai-based-price-fixing-scheme",
+          "source": "Hacker News",
+          "summary": "Major Gas Retailers Facing Class Action over AI-Based Price-Fixing Scheme",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "Inference Engineering, from Scratch",
+          "url": "https://ai-inference-engineering-from-scrat.vercel.app/",
+          "source": "Hacker News",
+          "summary": "Inference Engineering, from Scratch",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "Qwen 4 Is Looped, 18.3 pts on LiveCodeBench, 6.7 pts on AIME, Zero Regressions",
+          "url": "https://blog.tiltastech.com/projects/looped-qwen4-35b-recurrent-depth/",
+          "source": "Hacker News",
+          "summary": "Qwen 4 Is Looped, 18.3 pts on LiveCodeBench, 6.7 pts on AIME, Zero Regressions",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        }
+      ]
+    },
+    {
+      "name": "工程实践",
+      "items": [
+        {
+          "title": "Will AI Kill SaaS Like Streaming Disrupted Vinyl Records?",
+          "url": "https://neatread.net/will-ai-kill-saas-like-streaming-disrupted-vinyl-records",
+          "source": "Hacker News",
+          "summary": "Will AI Kill SaaS Like Streaming Disrupted Vinyl Records?",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "Show HN: Uikits.tech – 84 open-source UI Skill Packs for AI coding agents",
+          "url": "https://uikits.tech",
+          "source": "Hacker News",
+          "summary": "Show HN: Uikits.tech – 84 open-source UI Skill Packs for AI coding agents",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "Show HN: Pulse – Give your AI harnesses subscription usage context",
+          "url": "https://github.com/ashwnn/pulse",
+          "source": "Hacker News",
+          "summary": "Show HN: Pulse – Give your AI harnesses subscription usage context",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        }
+      ]
+    },
+    {
+      "name": "学习优先级",
+      "items": [
+        {
+          "title": "SF supe weighing limits on AI labs in indu. districts after new Anthropic lease",
+          "url": "https://sfist.com/2026/12/04/sf-leaders-push-to-restrict-ai-labs-in-industrial-districts-after-anthropic-signs-new-lease/",
+          "source": "Hacker News",
+          "summary": "SF supe weighing limits on AI labs in indu. districts after new Anthropic lease",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "Show HN: Dani, a team of AI agents that works on your own computer",
+          "url": "https://dani.danlab.dev",
+          "source": "Hacker News",
+          "summary": "Show HN: Dani, a team of AI agents that works on your own computer",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "Working as Intended – A pivotal moment in AI music creation?",
+          "url": "https://www.youtube.com/watch?v=Z6_ENp_fO_Y",
+          "source": "Hacker News",
+          "summary": "Working as Intended – A pivotal moment in AI music creation?",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        }
+      ]
+    },
+    {
+      "name": "职业信号",
+      "items": [
+        {
+          "title": "'Like Being Friends with Your Drug Dealer': Inside AA for AI",
+          "url": "https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/",
+          "source": "Hacker News",
+          "summary": "'Like Being Friends with Your Drug Dealer': Inside AA for AI",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "OpenAI growth stalls, reigniting fears about the AI boom",
+          "url": "https://www.latimes.com/business/story/2026-12-04/openai-growth-stalls-reigniting-fears-about-ai-boom",
+          "source": "Hacker News",
+          "summary": "OpenAI growth stalls, reigniting fears about the AI boom",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        }
+      ]
+    }
+  ],
+  "degraded": true
+}
