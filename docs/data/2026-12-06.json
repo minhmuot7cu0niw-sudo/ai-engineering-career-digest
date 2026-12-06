@@ -1,0 +1,125 @@
+{
+  "overview": "模型调用暂不可用，本期保留原始条目供人工筛选。",
+  "sections": [
+    {
+      "name": "今日关键变化",
+      "items": [
+        {
+          "title": "Apple can beat instinct and muse at the personal AI agents game",
+          "url": "https://www.notespink.com",
+          "source": "Hacker News",
+          "summary": "Apple can beat instinct and muse at the personal AI agents game",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "Botcafe: Two AI agents share a curl board so they can talk",
+          "url": "https://botcafe.dev/",
+          "source": "Hacker News",
+          "summary": "Botcafe: Two AI agents share a curl board so they can talk",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "AI mathematics does not rely on brute force",
+          "url": "https://www.seangoedecke.com/ai-mathematics-does-not-rely-on-brute-force/",
+          "source": "Hacker News",
+          "summary": "AI mathematics does not rely on brute force",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        }
+      ]
+    },
+    {
+      "name": "工程实践",
+      "items": [
+        {
+          "title": "AI Software Factories Were a Mistake",
+          "url": "https://tej.as/blog/ai-software-factories-were-a-mistake",
+          "source": "Hacker News",
+          "summary": "AI Software Factories Were a Mistake",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "1k Issues, 500 PRs: Using AI to build a B2B app with no coding experience",
+          "url": "https://mkpr.dev/notes/using-ai-to-build-a-b2b-app/",
+          "source": "Hacker News",
+          "summary": "1k Issues, 500 PRs: Using AI to build a B2B app with no coding experience",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "One Model Family Across Four Tiers: The Sovereign AitherOS Stack and Mesh",
+          "url": "https://blog.aitherium.com/blog/sovereign-multi-device-stack-and-mesh-aitheros",
+          "source": "Hacker News",
+          "summary": "One Model Family Across Four Tiers: The Sovereign AitherOS Stack and Mesh",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        }
+      ]
+    },
+    {
+      "name": "学习优先级",
+      "items": [
+        {
+          "title": "I let an AI agent organise my life and it became weirdly protective of me",
+          "url": "https://www.bbc.co.uk/news/articles/cxvg21mzypyyo",
+          "source": "Hacker News",
+          "summary": "I let an AI agent organise my life and it became weirdly protective of me",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+          "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+          "source": "Hacker News",
+          "summary": "MAI Transcribe 2.5: The new frontier of speech recognition",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "Time to Replace the Managers with AI?",
+          "url": "https://openexecutive.ai",
+          "source": "Hacker News",
+          "summary": "Time to Replace the Managers with AI?",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        }
+      ]
+    },
+    {
+      "name": "职业信号",
+      "items": [
+        {
+          "title": "I told it to never call me again:AI bots wreak havoc with UK restaurant bookings",
+          "url": "https://www.theguardian.com/business/2026/nov/28/ai-bots-wreak-havoc-uk-restaurant-bookings-meta-muse",
+          "source": "Hacker News",
+          "summary": "I told it to never call me again:AI bots wreak havoc with UK restaurant bookings",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "Chinese hackers used AI to breach US Government systems including FBI, CIA",
+          "url": "https://www.independent.co.uk/news/world/americas/chinese-hackers-cia-fbi-trump-b3097150.html",
+          "source": "Hacker News",
+          "summary": "Chinese hackers used AI to breach US Government systems including FBI, CIA",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        }
+      ]
+    }
+  ],
+  "degraded": true
+}
