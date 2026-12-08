@@ -1,0 +1,125 @@
+{
+  "overview": "模型调用暂不可用，本期保留原始条目供人工筛选。",
+  "sections": [
+    {
+      "name": "今日关键变化",
+      "items": [
+        {
+          "title": "Poland can build the coolest AI data center and get cheaper natural gas",
+          "url": "https://jacek.migdal.pl/2026/11/14/poland-coolest-ai-data-center-cheaper-gas",
+          "source": "Hacker News",
+          "summary": "Poland can build the coolest AI data center and get cheaper natural gas",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "Dollar AI",
+          "url": "https://64.larslabs.ch/",
+          "source": "Hacker News",
+          "summary": "Dollar AI",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "Show HN: Dockerlings v1.0 – TUI / web / agents",
+          "url": "https://github.com/furkan/dockerlings",
+          "source": "Hacker News",
+          "summary": "Show HN: Dockerlings v1.0 – TUI / web / agents",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        }
+      ]
+    },
+    {
+      "name": "工程实践",
+      "items": [
+        {
+          "title": "Is SaaS dead? What 3,446 podcast episodes said",
+          "url": "https://www.podengine.ai/stats/is-saas-dead",
+          "source": "Hacker News",
+          "summary": "Is SaaS dead? What 3,446 podcast episodes said",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "What an Agent Can Reach Through the Headless 360 MCP Server",
+          "url": "https://www.reco.ai/blog/what-an-agent-can-reach-through-the-headless-360-mcp-server",
+          "source": "Hacker News",
+          "summary": "What an Agent Can Reach Through the Headless 360 MCP Server",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "Designing Memory for AI Agents",
+          "url": "https://p99log.com/designing-memory-for-ai-agents/",
+          "source": "Hacker News",
+          "summary": "Designing Memory for AI Agents",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        }
+      ]
+    },
+    {
+      "name": "学习优先级",
+      "items": [
+        {
+          "title": "China Is Trying to Get U.S. Companies Addicted to Chinese AI Models",
+          "url": "https://chinaselectcommittee.house.gov/media/reports/joint-investigation-report-china-is-trying-to-get-us-companies-addicted-to-chinese-ai-models",
+          "source": "Hacker News",
+          "summary": "China Is Trying to Get U.S. Companies Addicted to Chinese AI Models",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "Show HN: AI Agent Infrastructure and Memory Compaction Specifications",
+          "url": "https://github.com/grfdsasdvef/awesome-ai-agent-infrastructure",
+          "source": "Hacker News",
+          "summary": "Show HN: AI Agent Infrastructure and Memory Compaction Specifications",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "Taking down Huang was about his support for open-weight AI",
+          "url": "https://twitter.com/esrtweet/status/2129681978777600207",
+          "source": "Hacker News",
+          "summary": "Taking down Huang was about his support for open-weight AI",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        }
+      ]
+    },
+    {
+      "name": "职业信号",
+      "items": [
+        {
+          "title": "PostmarketOS/Nura No-AI policy is a mistake",
+          "url": "https://befinitiv.wordpress.com/2026/12/05/postmarketos-nura-no-ai-policy-is-a-mistake/",
+          "source": "Hacker News",
+          "summary": "PostmarketOS/Nura No-AI policy is a mistake",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "Google doubles API prices for Gemini coding models",
+          "url": "https://aistudio.google.com/docs/pricing",
+          "source": "Hacker News",
+          "summary": "Google doubles API prices for Gemini coding models",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        }
+      ]
+    }
+  ],
+  "degraded": true
+}
