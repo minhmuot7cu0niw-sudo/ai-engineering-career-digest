@@ -1,0 +1,125 @@
+{
+  "overview": "模型调用暂不可用，本期保留原始条目供人工筛选。",
+  "sections": [
+    {
+      "name": "今日关键变化",
+      "items": [
+        {
+          "title": "Show HN: Alesia – Local Rust AI firewall for coding agents and LLM traffic",
+          "url": "https://getalesia.com/en",
+          "source": "Hacker News",
+          "summary": "Show HN: Alesia – Local Rust AI firewall for coding agents and LLM traffic",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "Show HN: Cactorial, a Mac app that lets your AI agent make video tutorials",
+          "url": "https://cactorial.com/",
+          "source": "Hacker News",
+          "summary": "Show HN: Cactorial, a Mac app that lets your AI agent make video tutorials",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "New York governor says she made 'over 500' reforms with the help of AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
+          "source": "Hacker News",
+          "summary": "New York governor says she made 'over 500' reforms with the help of AI",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        }
+      ]
+    },
+    {
+      "name": "工程实践",
+      "items": [
+        {
+          "title": "The Air Force AI Presentation That Caused a National Freakout",
+          "url": "https://www.404media.co/this-is-the-air-force-ai-presentation-that-caused-a-national-freakout/",
+          "source": "Hacker News",
+          "summary": "The Air Force AI Presentation That Caused a National Freakout",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "What OpenAI's new numbers mean for your AI emissions",
+          "url": "https://watershed.com/blog/openai-emissions",
+          "source": "Hacker News",
+          "summary": "What OpenAI's new numbers mean for your AI emissions",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "Automating Reverse Engineering: Building PwnRing with an AI Agent",
+          "url": "https://innerfirez.github.io/posts/automating-reverse-engineering-pwnring/",
+          "source": "Hacker News",
+          "summary": "Automating Reverse Engineering: Building PwnRing with an AI Agent",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        }
+      ]
+    },
+    {
+      "name": "学习优先级",
+      "items": [
+        {
+          "title": "The Morning Risk Elizabeth Warren Sets Her Regulatory Sights on Big AI",
+          "url": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-elizabeth-warren-sets-her-regulatory-sights-on-big-ai-586c9fc3",
+          "source": "Hacker News",
+          "summary": "The Morning Risk Elizabeth Warren Sets Her Regulatory Sights on Big AI",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "Character.ai Wants to Sell User Chats to the Highest Bidder",
+          "url": "https://gizmodo.com/character-ai-wants-to-sell-millions-of-user-chats-to-the-highest-bidder-2000845664",
+          "source": "Hacker News",
+          "summary": "Character.ai Wants to Sell User Chats to the Highest Bidder",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "After Fueling a Rent Surge, AI Giants Put $200M Toward San Francisco",
+          "url": "https://www.wsj.com/us-news/after-fueling-a-rent-surge-ai-giants-put-200-million-toward-san-francisco-housing-08155b61",
+          "source": "Hacker News",
+          "summary": "After Fueling a Rent Surge, AI Giants Put $200M Toward San Francisco",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        }
+      ]
+    },
+    {
+      "name": "职业信号",
+      "items": [
+        {
+          "title": "Bipartisan bill would require KYC checks for users of open-weight AI models",
+          "url": "https://cryptobriefing.com/bipartisan-bill-kyc-open-weight-ai-models/",
+          "source": "Hacker News",
+          "summary": "Bipartisan bill would require KYC checks for users of open-weight AI models",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "Building a real-time AI voice app with React Native and LiveKit [video]",
+          "url": "https://www.youtube.com/watch?v=NcKAQjqqJBI",
+          "source": "Hacker News",
+          "summary": "Building a real-time AI voice app with React Native and LiveKit [video]",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        }
+      ]
+    }
+  ],
+  "degraded": true
+}
