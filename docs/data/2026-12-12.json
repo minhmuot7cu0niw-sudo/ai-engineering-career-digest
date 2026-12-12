@@ -1,0 +1,125 @@
+{
+  "overview": "模型调用暂不可用，本期保留原始条目供人工筛选。",
+  "sections": [
+    {
+      "name": "今日关键变化",
+      "items": [
+        {
+          "title": "Programming languages designed for AI agents",
+          "url": "https://agentlanguages.dev/",
+          "source": "Hacker News",
+          "summary": "Programming languages designed for AI agents",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "AI Security Risks Have Created a 'Closing Window of Peril'",
+          "url": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
+          "source": "Hacker News",
+          "summary": "AI Security Risks Have Created a 'Closing Window of Peril'",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "When people with eating disorders turn to AI chatbots, 'sick choices' can happen",
+          "url": "https://text.npr.org/nx-s1-6068150",
+          "source": "Hacker News",
+          "summary": "When people with eating disorders turn to AI chatbots, 'sick choices' can happen",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        }
+      ]
+    },
+    {
+      "name": "工程实践",
+      "items": [
+        {
+          "title": "Orvain UI – 600 React and Vue blocks, with an MCP server for AI tools",
+          "url": "https://orvain.dev",
+          "source": "Hacker News",
+          "summary": "Orvain UI – 600 React and Vue blocks, with an MCP server for AI tools",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "The Five Boxing Wizards Jump Quickly (open source AI writing detection)",
+          "url": "https://www.argmin.net/p/the-five-boxing-wizards-jump-quickly",
+          "source": "Hacker News",
+          "summary": "The Five Boxing Wizards Jump Quickly (open source AI writing detection)",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "One person authored 113 AI papers this year, 89 accepted to NeurIPS",
+          "url": "https://www.theguardian.com/technology/2025/dec/06/ai-research-papers",
+          "source": "Hacker News",
+          "summary": "One person authored 113 AI papers this year, 89 accepted to NeurIPS",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        }
+      ]
+    },
+    {
+      "name": "学习优先级",
+      "items": [
+        {
+          "title": "Roast: Rust code intelligence engine for AI coding agents",
+          "url": "https://github.com/helsingin/roast",
+          "source": "Hacker News",
+          "summary": "Roast: Rust code intelligence engine for AI coding agents",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "AI leaders say they want transparency – compute is a metric to start with",
+          "url": "https://ourworldindata.org/ai-leaders-say-they-want-transparency-heres-one-metric-they-could-start-with",
+          "source": "Hacker News",
+          "summary": "AI leaders say they want transparency – compute is a metric to start with",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "If History's Geniuses Asked AI [video]",
+          "url": "https://www.youtube.com/watch?v=mItmw9n2TFg",
+          "source": "Hacker News",
+          "summary": "If History's Geniuses Asked AI [video]",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        }
+      ]
+    },
+    {
+      "name": "职业信号",
+      "items": [
+        {
+          "title": "Anthropic upgrades 'catastrophic risk' assessment for AI",
+          "url": "https://www.the-independent.com/tech/anthropic-ai-risk-claude-rsi-amodei-b3100876.html",
+          "source": "Hacker News",
+          "summary": "Anthropic upgrades 'catastrophic risk' assessment for AI",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "Show HN: Opsimath – A herdr-based education tool for AI-assisted learning",
+          "url": "https://github.com/luiscleto/opsimath",
+          "source": "Hacker News",
+          "summary": "Show HN: Opsimath – A herdr-based education tool for AI-assisted learning",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        }
+      ]
+    }
+  ],
+  "degraded": true
+}
