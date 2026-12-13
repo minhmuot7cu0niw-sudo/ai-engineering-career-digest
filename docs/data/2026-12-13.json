@@ -1,0 +1,125 @@
+{
+  "overview": "模型调用暂不可用，本期保留原始条目供人工筛选。",
+  "sections": [
+    {
+      "name": "今日关键变化",
+      "items": [
+        {
+          "title": "OpenAI beat me to proving pi + e is irrational",
+          "url": "https://kuber.studio/blog/AI/pi-plus-e",
+          "source": "Hacker News",
+          "summary": "OpenAI beat me to proving pi + e is irrational",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "Show HN: I turned 142 pages of AI vendors' prompting docs into per-model rules",
+          "url": "https://thepromptbuilder.ai/try",
+          "source": "Hacker News",
+          "summary": "Show HN: I turned 142 pages of AI vendors' prompting docs into per-model rules",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "Show HN: Financial Sentiment – small MIT-licensed model for financial text tone",
+          "url": "https://github.com/arsentev-ai/finbert-alternative-financial-sentiment",
+          "source": "Hacker News",
+          "summary": "Show HN: Financial Sentiment – small MIT-licensed model for financial text tone",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        }
+      ]
+    },
+    {
+      "name": "工程实践",
+      "items": [
+        {
+          "title": "Spatially distributed air quality and impacts of data center electricity demand",
+          "url": "https://iopscience.iop.org/article/10.1088/1748-9326/aebbd4",
+          "source": "Hacker News",
+          "summary": "Spatially distributed air quality and impacts of data center electricity demand",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "All-uncensored-AI: Your own uncensored AI on your computer or phone. One",
+          "url": "https://github.com/51bodila/all-uncensored-ai",
+          "source": "Hacker News",
+          "summary": "All-uncensored-AI: Your own uncensored AI on your computer or phone. One",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "It may not be AI's fault: tracing 489 broken translations to their commits",
+          "url": "https://shipi18n.com/blog/where-broken-translations-come-from",
+          "source": "Hacker News",
+          "summary": "It may not be AI's fault: tracing 489 broken translations to their commits",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        }
+      ]
+    },
+    {
+      "name": "学习优先级",
+      "items": [
+        {
+          "title": "Show HN: AI Council – Code graph and file-anchored knowledge for coding agents",
+          "url": "https://github.com/ai-council-io/ai-council",
+          "source": "Hacker News",
+          "summary": "Show HN: AI Council – Code graph and file-anchored knowledge for coding agents",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "I'm still faster than AI (I think)",
+          "url": "https://j11g.com/im-still-faster-than-an-llm-i-think",
+          "source": "Hacker News",
+          "summary": "I'm still faster than AI (I think)",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "Pro Cyclists Are Testing a 160-Gram Airbag Jersey",
+          "url": "https://velo.outsideonline.com/road/road-gear/castelli-160-gram-cycling-airbag-jersey/",
+          "source": "Hacker News",
+          "summary": "Pro Cyclists Are Testing a 160-Gram Airbag Jersey",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        }
+      ]
+    },
+    {
+      "name": "职业信号",
+      "items": [
+        {
+          "title": "What AI has taken from my students",
+          "url": "https://stanforddaily.com/2026/12/10/what-ai-has-taken-from-my-students/",
+          "source": "Hacker News",
+          "summary": "What AI has taken from my students",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "Snapshot.news – free, unlimited news as one image for AI agents",
+          "url": "https://snapshot.news/",
+          "source": "Hacker News",
+          "summary": "Snapshot.news – free, unlimited news as one image for AI agents",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        }
+      ]
+    }
+  ],
+  "degraded": true
+}
