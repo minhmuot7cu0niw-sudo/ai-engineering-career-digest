@@ -1,0 +1,125 @@
+{
+  "overview": "模型调用暂不可用，本期保留原始条目供人工筛选。",
+  "sections": [
+    {
+      "name": "今日关键变化",
+      "items": [
+        {
+          "title": "Show HN: ChatFerret – local full-text search for your claude.ai history",
+          "url": "https://chromewebstore.google.com/detail/chatferret-for-claude/gacjadenodncepoklfoblmgomhlniklk",
+          "source": "Hacker News",
+          "summary": "Show HN: ChatFerret – local full-text search for your claude.ai history",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "Current State of AI for Mathemathics",
+          "url": "https://j-stoerk.github.io/post-popping-the-convex-hull.html",
+          "source": "Hacker News",
+          "summary": "Current State of AI for Mathemathics",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "Apple Reportedly Planning Major AI Server Upgrade in 2027",
+          "url": "https://www.macrumors.com/2026/12/14/apple-planning-ai-server-upgrade/",
+          "source": "Hacker News",
+          "summary": "Apple Reportedly Planning Major AI Server Upgrade in 2027",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        }
+      ]
+    },
+    {
+      "name": "工程实践",
+      "items": [
+        {
+          "title": "Since 'AI-First' Promise, Duolingo Stock Plummets 68%. Investors Sue",
+          "url": "https://m.slashdot.org/story/459580",
+          "source": "Hacker News",
+          "summary": "Since 'AI-First' Promise, Duolingo Stock Plummets 68%. Investors Sue",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "Radio ga ga replaces screens with analog dials and e-ink display for AI audio",
+          "url": "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/",
+          "source": "Hacker News",
+          "summary": "Radio ga ga replaces screens with analog dials and e-ink display for AI audio",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "AI Is Not Intelligent",
+          "url": "https://firstthings.com/ai-is-not-intelligent/",
+          "source": "Hacker News",
+          "summary": "AI Is Not Intelligent",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        }
+      ]
+    },
+    {
+      "name": "学习优先级",
+      "items": [
+        {
+          "title": "AI Doomer arguments are surprisingly unpersuasive",
+          "url": "https://blog.caseyhandmer.com/2026/12/13/ai-doomer-arguments-are-surprisingly-unpersuasive-given-that-persuasion-is-a-skill-that-can-be-learned/",
+          "source": "Hacker News",
+          "summary": "AI Doomer arguments are surprisingly unpersuasive",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "When will AI start improving itself recursively?",
+          "url": "https://www.economist.com/science-and-technology/2026/12/13/when-will-ai-start-improving-itself-recursively",
+          "source": "Hacker News",
+          "summary": "When will AI start improving itself recursively?",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "Australian researchers create font to frustrate AI bots",
+          "url": "https://techxplore.com/news/2026-12-australian-font-frustrate-ai-bots.html",
+          "source": "Hacker News",
+          "summary": "Australian researchers create font to frustrate AI bots",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        }
+      ]
+    },
+    {
+      "name": "职业信号",
+      "items": [
+        {
+          "title": "Show HN: An inference control plane for Kubernetes",
+          "url": "https://kinference.ai",
+          "source": "Hacker News",
+          "summary": "Show HN: An inference control plane for Kubernetes",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "AI Computers",
+          "url": "https://stratechery.com/2026/ai-computers/",
+          "source": "Hacker News",
+          "summary": "AI Computers",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        }
+      ]
+    }
+  ],
+  "degraded": true
+}
