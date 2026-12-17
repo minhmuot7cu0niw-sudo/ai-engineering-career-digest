@@ -1,0 +1,125 @@
+{
+  "overview": "模型调用暂不可用，本期保留原始条目供人工筛选。",
+  "sections": [
+    {
+      "name": "今日关键变化",
+      "items": [
+        {
+          "title": "States Sue AI Developers over 'Increasingly Dangerous' Models",
+          "url": "https://www.wsj.com/tech/ai/states-sue-ai-developers-over-increasingly-dangerous-models-9f2c96c3",
+          "source": "Hacker News",
+          "summary": "States Sue AI Developers over 'Increasingly Dangerous' Models",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "Edit Image Text AI: replace text in existing photos, screenshots, and posters",
+          "url": "https://editimagetextai.com/",
+          "source": "Hacker News",
+          "summary": "Edit Image Text AI: replace text in existing photos, screenshots, and posters",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "PayTree – All your payment links, AI invoicing, and budget in one place",
+          "url": "https://paytree.to",
+          "source": "Hacker News",
+          "summary": "PayTree – All your payment links, AI invoicing, and budget in one place",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        }
+      ]
+    },
+    {
+      "name": "工程实践",
+      "items": [
+        {
+          "title": "v0.40.23",
+          "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23",
+          "source": "GitHub Release: ollama/ollama",
+          "summary": "<h2>Nemotron 3.5 Decision 8B</h2> <p>NVIDIA's <a href=\"https://ollama.com/library/nemotron-3.5-decision\" rel=\"nofollow\">nemotron-3.5-decision</a> is now supported locally in Ollama. It is NVIDIA's first open decision model. It takes text and returns choices, yes/no probabilities and scores for the questions you supply. It is a 7.2 GB download.</p> <div class=\"snippet-clipboard-content notranslate position-relative overflow-auto\" data-snippet-clipboard-copy-content=\"ollama run nemotron-3.5-decision &quot;Our checkout is down.&quot; --ask &quot;Is this urgent?&quot;\"><pre class=\"notranslate\"><code>ollama run nemotron-3.5-decision \"Our checkout is down.\" --ask \"Is this urgent?\" </code></pre></div> <h2>Clef 2</h2> <p>Cloudflare's <a href=\"https://ollama.com/library/clef-2\" rel=\"nofollow\">clef-2</a> is now supported locally in Ollama. It is a multimodal decision model built on Qwen4-35B-A3B. It reads text, JSON and images, and returns probabilities for the answers you allow. The default tag is a 35 GB download.</p> <div class=\"snippet-clipboard-content notranslate position-relative overflow-auto\" data-snippet-clipboard-copy-content=\"ollama run clef-2 &quot;Invoice from Acme: total 1,250 USD, status overdue.&quot; \\ --ask &quot;Is the total above 1000 USD?&quot;\"><pre class=\"notranslate\"><code>ollama run clef-2 \"Invoice from Acme: total 1,250 USD, status overdue.\" \\ --ask \"Is the total above 1000 USD?\" </code></pre></div> <p>Note: clef-2 is supported on Apple silicon in this release.</p> <p>Semantic Router Labs' <a href=\"https://ollama.com/library/d3.1-nano\" rel=\"nofollow\">d3.1-nano</a> is now supported locally in Ollama. It is a 2.2B decision model that answers multiple-choice, yes-or-no and rating questions about text and images. It is a 2.6 GB download.</p> <div class=\"snippet-clipboard-content notranslate position-relative overflow-auto\" data-snippet-clipboard-copy-content=\"ollama run d3.1-nano 'The order arrived yesterday, but the screen is cracked. Please refund the purchase.' \\ --ask 'Which team should handle this ticket?' \\ --choice returns='Damaged items and returns' \\ --choice billing='Incorrect charges and invoices' \\ --choice technical='Software troubleshooting' \\ --format json\"><pre class=\"notranslate\"><code>ollama run d3.1-nano 'The order arrived yesterday, but the screen is cracked. Please refund the purchase.' \\ --ask 'Which team should handle this ticket?' \\ --choice returns='Damaged items and returns' \\ --choice billing='Incorrect charges and invoices' \\ --choice technical='Software troubleshooting' \\ --format json </code></pre></div> <h2>What's Changed</h2> <ul> <li>Faster Qwen4, Qwen3.8 Flash Next, Qwen 3.6 and Qwen 3.5 on Apple silicon by <a href=\"https://github.com/dhiltgen\">@dhiltgen</a> in <a href=\"https://github.com/ollama/ollama/pull/20340\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/ollama/ollama/pull/20340/hovercard\">#20340</a>, <a href=\"https://github.com/ollama/ollama/pull/20342\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/ollama/ollama/pull/20342/hovercard\">#20342</a> and <a href=\"https://github.com/ollama/ollama/pull/20343\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/ollama/ollama/pull/20343/hovercard\">#20343</a></li> <li>GGUF models now report an error when a reply is cut off, instead of showing it as complete by <a href=\"https://github.com/milennalim\">@milennalim</a> in <a href=\"https://github.com/ollama/ollama/pull/20107\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/ollama/ollama/pull/20107/hovercard\">#20107</a></li> <li>Better tool calling with Nemotron Bolt models by <a href=\"https://github.com/pdevine\">@pdevine</a> in <a href=\"https://github.com/ollama/ollama/pull/20464\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/ollama/ollama/pull/20464/hovercard\">#20464</a></li> <li>SDKs generated from the OpenAPI spec now include timing and token counts for chat streams by <a href=\"https://github.com/ltianyi992\">@ltianyi992</a> in <a href=\"https://github.com/ollama/ollama/pull/16218\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/ollama/ollama/pull/16218/hovercard\">#16218</a></li> <li>New docs for audio transcription, Teams and API error codes by <a href=\"https://github.com/anra8571\">@anra8571</a> in <a href=\"https://github.com/ollama/ollama/pull/20369\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/ollama/ollama/pull/20369/hovercard\">#20369</a>, <a href=\"https://github.com/ollama/ollama/pull/20395\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/ollama/ollama/pull/20395/hovercard\">#20395</a> and <a href=\"https://github.com/ollama/ollama/pull/20368\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/ollama/ollama/pull/20368/hovercard\">#20368</a></li> <li>Updated MLX and llama.cpp by <a href=\"https://github.com/dhiltgen\">@dhiltgen</a> in <a href=\"https://github.com/ollama/ollama/pull/20488\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/ollama/ollama/pull/20488/hovercard\">#20488</a> and <a href=\"https://github.com/ollama/ollama/pull/20489\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/ollama/ollama/pull/20489/hovercard\">#20489</a></li> </ul> <h2>New Contributors</h2> <ul> <li><a class=\"user-mention notranslate\" data-hovercard-type=\"user\" data-hovercard-url=\"/users/ltianyi992/hovercard\" data-octo-click=\"hovercard-link-click\" data-octo-dimensions=\"link_type:self\" href=\"https://github.com/ltianyi992\">@ltianyi992</a> made their first contribution in <a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"4474285576\" data-permission-text=\"Title is private\" data-url=\"https://github.com/ollama/ollama/issues/16218\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/ollama/ollama/pull/16218/hovercard\" href=\"https://github.com/ollama/ollama/pull/16218\">#16218</a></li> </ul> <p><strong>Full Changelog</strong>: <a class=\"commit-link\" href=\"https://github.com/ollama/ollama/compare/v0.40.22...v0.40.23-rc0\"><tt>v0.40.22...v0.40.23-rc0</tt></a></p>",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "Show HN: Kram Relay – open-source AI agent harness in the browser tab",
+          "url": "https://github.com/Kram-Org/relay",
+          "source": "Hacker News",
+          "summary": "Show HN: Kram Relay – open-source AI agent harness in the browser tab",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "Show HN: I abliterated a 35B model in 69 minutes for $7.38, Here's the Story",
+          "url": "https://huggingface.co/Oathbreaker-AI/oathbreaker-qwen4-35b-a3b-abliterated-GGUF",
+          "source": "Hacker News",
+          "summary": "Show HN: I abliterated a 35B model in 69 minutes for $7.38, Here's the Story",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        }
+      ]
+    },
+    {
+      "name": "学习优先级",
+      "items": [
+        {
+          "title": "So when AI generates 1M Oscar-worthy movies a day, what then?",
+          "url": "https://ivanca.github.io/ai/2026/12/16/when-ai-generates-1-million-oscar-worthy-movies-a-day-what-then/",
+          "source": "Hacker News",
+          "summary": "So when AI generates 1M Oscar-worthy movies a day, what then?",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "New AI orchestrator:Peer-bridge. and I would appreciate your feedback and help",
+          "url": "https://github.com/hwanyong/peer-bridge",
+          "source": "Hacker News",
+          "summary": "New AI orchestrator:Peer-bridge. and I would appreciate your feedback and help",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "Cloudflare signs $8.6B AI deal, raises revenue forecasts",
+          "url": "https://www.reuters.com/technology/cloudflare-signs-86-billion-ai-deal-raises-revenue-forecasts-2026-12-14/",
+          "source": "Hacker News",
+          "summary": "Cloudflare signs $8.6B AI deal, raises revenue forecasts",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        }
+      ]
+    },
+    {
+      "name": "职业信号",
+      "items": [
+        {
+          "title": "Meta Brain Perception Decoder",
+          "url": "https://aidemos.atmeta.com/brain-perception-decoder/",
+          "source": "Hacker News",
+          "summary": "Meta Brain Perception Decoder",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "Nvidia Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents",
+          "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+          "source": "Hacker News",
+          "summary": "Nvidia Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        }
+      ]
+    }
+  ],
+  "degraded": true
+}
