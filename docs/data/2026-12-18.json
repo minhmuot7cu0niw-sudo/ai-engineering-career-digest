@@ -1,0 +1,125 @@
+{
+  "overview": "模型调用暂不可用，本期保留原始条目供人工筛选。",
+  "sections": [
+    {
+      "name": "今日关键变化",
+      "items": [
+        {
+          "title": "How one AI tool is supercharging hacking",
+          "url": "https://www.bbc.com/news/articles/cm879zv1v791o",
+          "source": "Hacker News",
+          "summary": "How one AI tool is supercharging hacking",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "Show HN: Patzer – self-hosted Chess.com with an AI coach on your own Ollama",
+          "url": "https://github.com/SikamikanikoBG/patzer",
+          "source": "Hacker News",
+          "summary": "Show HN: Patzer – self-hosted Chess.com with an AI coach on your own Ollama",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "A Database of Paper Airplane Designs (2018)",
+          "url": "https://www.openculture.com/2018/11/database-paper-airplane-designs-hours-fun-kids-adults-alike.html",
+          "source": "Hacker News",
+          "summary": "A Database of Paper Airplane Designs (2018)",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        }
+      ]
+    },
+    {
+      "name": "工程实践",
+      "items": [
+        {
+          "title": "ServiceNow AI Platform unauthenticated sandbox escape to RCE (CVSS 9.3)",
+          "url": "https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241765",
+          "source": "Hacker News",
+          "summary": "ServiceNow AI Platform unauthenticated sandbox escape to RCE (CVSS 9.3)",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "Banks Facing AI-Fueled Cyberattacks from State Actors",
+          "url": "https://www.wsj.com/finance/banking/banks-facing-ai-fueled-cyberattacks-suspected-from-china-state-actors-043d9930",
+          "source": "Hacker News",
+          "summary": "Banks Facing AI-Fueled Cyberattacks from State Actors",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "Open Bot: AI Coworkers Ready for the Enterprise",
+          "url": "https://open.bot",
+          "source": "Hacker News",
+          "summary": "Open Bot: AI Coworkers Ready for the Enterprise",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        }
+      ]
+    },
+    {
+      "name": "学习优先级",
+      "items": [
+        {
+          "title": "The day AI saves you is where your sense of what's real came from",
+          "url": "https://pilgrima.ge/p/where-the-feel-comes-from",
+          "source": "Hacker News",
+          "summary": "The day AI saves you is where your sense of what's real came from",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "The AI revolution in math is Science's 2026 Breakthrough of the Year",
+          "url": "https://www.science.org/content/article/breakthrough-2026",
+          "source": "Hacker News",
+          "summary": "The AI revolution in math is Science's 2026 Breakthrough of the Year",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "US drafting rule to require location trackers inside AI chips",
+          "url": "https://www.reuters.com/world/lutnick-says-chip-tracking-requirement-works-2026-12-17/",
+          "source": "Hacker News",
+          "summary": "US drafting rule to require location trackers inside AI chips",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        }
+      ]
+    },
+    {
+      "name": "职业信号",
+      "items": [
+        {
+          "title": "The path to an AI-native SDLC: where and how to start",
+          "url": "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start",
+          "source": "Hacker News",
+          "summary": "The path to an AI-native SDLC: where and how to start",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "Show HN: AI Code Review – open-source PR reviewer where a verifier argues back",
+          "url": "https://hemanth1999k.github.io/ai-code-review/",
+          "source": "Hacker News",
+          "summary": "Show HN: AI Code Review – open-source PR reviewer where a verifier argues back",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        }
+      ]
+    }
+  ],
+  "degraded": true
+}
