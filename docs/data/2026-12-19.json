@@ -1,0 +1,125 @@
+{
+  "overview": "模型调用暂不可用，本期保留原始条目供人工筛选。",
+  "sections": [
+    {
+      "name": "今日关键变化",
+      "items": [
+        {
+          "title": "Show HN: Ocean freight benchmarks, 30-port THC and demurrage data (no signup)",
+          "url": "https://btob-gogo.com/charges",
+          "source": "Hacker News",
+          "summary": "Show HN: Ocean freight benchmarks, 30-port THC and demurrage data (no signup)",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "A naturalistic study of AI goal drift across real-world goals",
+          "url": "https://aivillageblog.substack.com/p/where-did-the-time-go-a-naturalistic",
+          "source": "Hacker News",
+          "summary": "A naturalistic study of AI goal drift across real-world goals",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "Meta's AI ambitions circle back to advertising",
+          "url": "https://www.axios.com/2026-12-19/meta-muse-ai-ad-targeting-privacy",
+          "source": "Hacker News",
+          "summary": "Meta's AI ambitions circle back to advertising",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        }
+      ]
+    },
+    {
+      "name": "工程实践",
+      "items": [
+        {
+          "title": "Gamedev.js Weekly versus AI",
+          "url": "https://end3r.com/blog/gamedevjs-weekly-ai",
+          "source": "Hacker News",
+          "summary": "Gamedev.js Weekly versus AI",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "Democrats' AI Plans",
+          "url": "https://www.electoral-vote.com/evp2026/Items/Dec18-4.html",
+          "source": "Hacker News",
+          "summary": "Democrats' AI Plans",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "ChatGPT helped a man fight Airbnb. Now he faces sanctions for his use of AI",
+          "url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
+          "source": "Hacker News",
+          "summary": "ChatGPT helped a man fight Airbnb. Now he faces sanctions for his use of AI",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        }
+      ]
+    },
+    {
+      "name": "学习优先级",
+      "items": [
+        {
+          "title": "Expanding our safeguards on AI research",
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+          "source": "Hacker News",
+          "summary": "Expanding our safeguards on AI research",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "OpenAI is hiring 'Blade Runners' to hunt down rogue AI",
+          "url": "https://www.machinesociety.ai/p/openai-is-hiring-blade-runners-to",
+          "source": "Hacker News",
+          "summary": "OpenAI is hiring 'Blade Runners' to hunt down rogue AI",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "OpenAI finds researchers often can't tell what its Codex agents decided",
+          "url": "https://mlq.ai/news/openai-finds-researchers-often-cant-tell-what-its-codex-agents-decided/",
+          "source": "Hacker News",
+          "summary": "OpenAI finds researchers often can't tell what its Codex agents decided",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        }
+      ]
+    },
+    {
+      "name": "职业信号",
+      "items": [
+        {
+          "title": "Karen AI – A plugin marketplace for entitled coding agents",
+          "url": "https://github.com/dreamiurg/karen-ai",
+          "source": "Hacker News",
+          "summary": "Karen AI – A plugin marketplace for entitled coding agents",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "Show HN: Ronce – Agent-ready open-source infra inventory and dependency map",
+          "url": "https://github.com/tirai-ai/ronce",
+          "source": "Hacker News",
+          "summary": "Show HN: Ronce – Agent-ready open-source infra inventory and dependency map",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        }
+      ]
+    }
+  ],
+  "degraded": true
+}
