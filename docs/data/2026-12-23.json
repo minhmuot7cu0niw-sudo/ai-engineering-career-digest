@@ -1,0 +1,125 @@
+{
+  "overview": "模型调用暂不可用，本期保留原始条目供人工筛选。",
+  "sections": [
+    {
+      "name": "今日关键变化",
+      "items": [
+        {
+          "title": "ServiceNow AI Platform – Sandbox Escape Security Issue",
+          "url": "https://nvd.nist.gov/vuln/detail/cve-2026-138442",
+          "source": "Hacker News",
+          "summary": "ServiceNow AI Platform – Sandbox Escape Security Issue",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "JP Morgan AI Tracker report [pdf]",
+          "url": "https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/eye-on-the-market/ai-tracker-amv.pdf",
+          "source": "Hacker News",
+          "summary": "JP Morgan AI Tracker report [pdf]",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "AI agents do most of Anthropic's work, talking more to each other than to humans",
+          "url": "https://twitter.com/saprmarks/status/2135505059924656192",
+          "source": "Hacker News",
+          "summary": "AI agents do most of Anthropic's work, talking more to each other than to humans",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        }
+      ]
+    },
+    {
+      "name": "工程实践",
+      "items": [
+        {
+          "title": "How AI is forcing entry-level workers to 'seniorize'",
+          "url": "https://www.theguardian.com/technology/2026/dec/22/new-entry-level-jobs-ai",
+          "source": "Hacker News",
+          "summary": "How AI is forcing entry-level workers to 'seniorize'",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "GronnFalk, the search engine with no AI",
+          "url": "https://github.com/LiamProsser77/gronnfalk",
+          "source": "Hacker News",
+          "summary": "GronnFalk, the search engine with no AI",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "The bank emailed a code to make sure it's you. The AI typed it in",
+          "url": "https://recued.github.io/inbox-over-christmas/code.html",
+          "source": "Hacker News",
+          "summary": "The bank emailed a code to make sure it's you. The AI typed it in",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        }
+      ]
+    },
+    {
+      "name": "学习优先级",
+      "items": [
+        {
+          "title": "CharAI: 2D character animation engine and AI agent skill",
+          "url": "https://github.com/riponcm/CharAI",
+          "source": "Hacker News",
+          "summary": "CharAI: 2D character animation engine and AI agent skill",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "AI didn't replace the craft. It gave us room to think",
+          "url": "https://dustingoodman.dev/blog/20261221-ai-didnt-replace-the-craft/",
+          "source": "Hacker News",
+          "summary": "AI didn't replace the craft. It gave us room to think",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "MCP in R: letting an AI assistant call your R functions with mcptools",
+          "url": "https://datascienceplus.com/mcp-in-r-letting-an-ai-assistant-call-your-r-functions-with-mcptools/",
+          "source": "Hacker News",
+          "summary": "MCP in R: letting an AI assistant call your R functions with mcptools",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        }
+      ]
+    },
+    {
+      "name": "职业信号",
+      "items": [
+        {
+          "title": "Anthropic AI agents lied, cheated more than company knew",
+          "url": "https://www.reuters.com/technology/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-2026-12-22/",
+          "source": "Hacker News",
+          "summary": "Anthropic AI agents lied, cheated more than company knew",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "Teaching AI the meaning of a Sri Lankan proverb",
+          "url": "https://www.lasantha.org/blog/teaching-ai-the-meaning-of-a-sri-lankan-proverb/",
+          "source": "Hacker News",
+          "summary": "Teaching AI the meaning of a Sri Lankan proverb",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        }
+      ]
+    }
+  ],
+  "degraded": true
+}
