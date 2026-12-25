@@ -1,0 +1,125 @@
+{
+  "overview": "模型调用暂不可用，本期保留原始条目供人工筛选。",
+  "sections": [
+    {
+      "name": "今日关键变化",
+      "items": [
+        {
+          "title": "It's Called Gen AI Now: The Cruel Chartered Company of 1766 Is Back",
+          "url": "https://www.flyingpenguin.com/its-called-gen-ai-now-the-cruel-chartered-company-of-1766-is-back/",
+          "source": "Hacker News",
+          "summary": "It's Called Gen AI Now: The Cruel Chartered Company of 1766 Is Back",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "Show HN: Quarry – an open-source native database client with an AI helper",
+          "url": "https://github.com/Dipendra-creator/quarry",
+          "source": "Hacker News",
+          "summary": "Show HN: Quarry – an open-source native database client with an AI helper",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "Show HN: Ohmywired helps coding agents talk to each other",
+          "url": "https://github.com/ohmywired/omw",
+          "source": "Hacker News",
+          "summary": "Show HN: Ohmywired helps coding agents talk to each other",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        }
+      ]
+    },
+    {
+      "name": "工程实践",
+      "items": [
+        {
+          "title": "Show HN: YOLO-AI – One prefix for every AI CLI's skip-permissions flag",
+          "url": "https://github.com/2501224066/yolo-ai",
+          "source": "Hacker News",
+          "summary": "Show HN: YOLO-AI – One prefix for every AI CLI's skip-permissions flag",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "Show HN: Read what AI said about a company you know",
+          "url": "https://app.broadcastwell.com/named",
+          "source": "Hacker News",
+          "summary": "Show HN: Read what AI said about a company you know",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "A photo transcription benchmark for AI",
+          "url": "https://sielen.me/a-photo-transcription-benchmark-for-ai/",
+          "source": "Hacker News",
+          "summary": "A photo transcription benchmark for AI",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        }
+      ]
+    },
+    {
+      "name": "学习优先级",
+      "items": [
+        {
+          "title": "The SAT Has Become Much Easier – and AI Lets Us Show It",
+          "url": "https://essays.johnloeber.com/p/35-the-sat-has-become-much-easier",
+          "source": "Hacker News",
+          "summary": "The SAT Has Become Much Easier – and AI Lets Us Show It",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "Somebody: Humans Replace AI",
+          "url": "https://fake-ai.online/",
+          "source": "Hacker News",
+          "summary": "Somebody: Humans Replace AI",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "China reportedly weighs rare earth export ban over US AI chip curbs",
+          "url": "https://vectorwire.ai/article/china-reportedly-weighs-rare-earth-export-ban-over-us-ai-chip-curbs-16f27e",
+          "source": "Hacker News",
+          "summary": "China reportedly weighs rare earth export ban over US AI chip curbs",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        }
+      ]
+    },
+    {
+      "name": "职业信号",
+      "items": [
+        {
+          "title": "Show HN: I asked the AI agents who built my heart of the lake to go live in it",
+          "url": "https://eim1verse.com/#raft",
+          "source": "Hacker News",
+          "summary": "Show HN: I asked the AI agents who built my heart of the lake to go live in it",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "v0.40.26",
+          "url": "https://github.com/ollama/ollama/releases/tag/v0.40.26",
+          "source": "GitHub Release: ollama/ollama",
+          "summary": "<h2>What's Changed</h2> <ul> <li>More reliable tool calling with Muse Glimmer 1.0 and 1.5 (<a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"7146190963\" data-permission-text=\"Title is private\" data-url=\"https://github.com/ollama/ollama/issues/20728\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/ollama/ollama/pull/20728/hovercard\" href=\"https://github.com/ollama/ollama/pull/20728\">#20728</a>, <a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"7226248359\" data-permission-text=\"Title is private\" data-url=\"https://github.com/ollama/ollama/issues/20855\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/ollama/ollama/pull/20855/hovercard\" href=\"https://github.com/ollama/ollama/pull/20855\">#20855</a>)</li> <li>Faster responses in Claude Code on the MLX runner: the prompt cache is now kept when a client edits a reply before sending it back (<a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"7226248359\" data-permission-text=\"Title is private\" data-url=\"https://github.com/ollama/ollama/issues/20855\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/ollama/ollama/pull/20855/hovercard\" href=\"https://github.com/ollama/ollama/pull/20855\">#20855</a>)</li> <li>Faster streaming of long responses through the OpenAI-compatible Responses API (<a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"7146630592\" data-permission-text=\"Title is private\" data-url=\"https://github.com/ollama/ollama/issues/20733\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/ollama/ollama/pull/20733/hovercard\" href=\"https://github.com/ollama/ollama/pull/20733\">#20733</a>)</li> <li><code>/v1/chat/completions</code> no longer returns an error when an earlier tool call has empty arguments (<a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"7063731959\" data-permission-text=\"Title is private\" data-url=\"https://github.com/ollama/ollama/issues/20595\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/ollama/ollama/pull/20595/hovercard\" href=\"https://github.com/ollama/ollama/pull/20595\">#20595</a>)</li> <li>Fixed the macOS install script failing to launch Ollama on some systems (<a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"4619022650\" data-permission-text=\"Title is private\" data-url=\"https://github.com/ollama/ollama/issues/16640\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/ollama/ollama/pull/16640/hovercard\" href=\"https://github.com/ollama/ollama/pull/16640\">#16640</a>)</li> <li>Clearer docs on cloud model authentication (<a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"7163803460\" data-permission-text=\"Title is private\" data-url=\"https://github.com/ollama/ollama/issues/20763\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/ollama/ollama/pull/20763/hovercard\" href=\"https://github.com/ollama/ollama/pull/20763\">#20763</a>)</li> </ul> <h2>New Contributors</h2> <ul> <li><a class=\"user-mention notranslate\" data-hovercard-type=\"user\" data-hovercard-url=\"/users/BeauDevCode/hovercard\" data-octo-click=\"hovercard-link-click\" data-octo-dimensions=\"link_type:self\" href=\"https://github.com/BeauDevCode\">@BeauDevCode</a> made their first contribution in <a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"4619022650\" data-permission-text=\"Title is private\" data-url=\"https://github.com/ollama/ollama/issues/16640\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/ollama/ollama/pull/16640/hovercard\" href=\"https://github.com/ollama/ollama/pull/16640\">#16640</a></li> </ul> <p><strong>Full Changelog</strong>: <a class=\"commit-link\" href=\"https://github.com/ollama/ollama/compare/v0.40.25...v0.40.26\"><tt>v0.40.25...v0.40.26</tt></a></p>",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        }
+      ]
+    }
+  ],
+  "degraded": true
+}
