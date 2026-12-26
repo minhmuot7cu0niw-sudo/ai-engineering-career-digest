@@ -1,0 +1,125 @@
+{
+  "overview": "模型调用暂不可用，本期保留原始条目供人工筛选。",
+  "sections": [
+    {
+      "name": "今日关键变化",
+      "items": [
+        {
+          "title": "I made a simple word processor that proves you didn't use AI to write your novel",
+          "url": "https://github.com/alonsovm47/Inktape",
+          "source": "Hacker News",
+          "summary": "I made a simple word processor that proves you didn't use AI to write your novel",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "The night sky will change dramatically if SpaceX launches 1M AI data centers",
+          "url": "https://www.npr.org/2026/12/24/nx-s1-6079809/astronomy-night-sky-ai-data-centers",
+          "source": "Hacker News",
+          "summary": "The night sky will change dramatically if SpaceX launches 1M AI data centers",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "Ten years of indie hacking, killed by AI",
+          "url": "https://www.coryzue.com/writing/the-end-of-an-era/",
+          "source": "Hacker News",
+          "summary": "Ten years of indie hacking, killed by AI",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        }
+      ]
+    },
+    {
+      "name": "工程实践",
+      "items": [
+        {
+          "title": "People Who Are Serious About AI Should Make Their Own Hardware",
+          "url": "https://sahin.io/blog/people-who-are-really-serious-about-ai-should-make-their-own-hardware",
+          "source": "Hacker News",
+          "summary": "People Who Are Serious About AI Should Make Their Own Hardware",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "Google admits AI search is making 'far fewer people' visit websites",
+          "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+          "source": "Hacker News",
+          "summary": "Google admits AI search is making 'far fewer people' visit websites",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "AI-written economics papers are citing papers differently",
+          "url": "https://paulgp.substack.com/p/ai-written-economics-papers-are-citing",
+          "source": "Hacker News",
+          "summary": "AI-written economics papers are citing papers differently",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        }
+      ]
+    },
+    {
+      "name": "学习优先级",
+      "items": [
+        {
+          "title": "Iran vows to destroy US AI infrastructure if war resumes",
+          "url": "https://www.foxnews.com/world/iran-vows-destroy-us-artificial-intelligence-infrastructure-war-resumes",
+          "source": "Hacker News",
+          "summary": "Iran vows to destroy US AI infrastructure if war resumes",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "Show HN: AI Crew Room – Ask multiple AIs in one room and see where they disagree",
+          "url": "https://aicrewroom.com",
+          "source": "Hacker News",
+          "summary": "Show HN: AI Crew Room – Ask multiple AIs in one room and see where they disagree",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "AI wrote our trading bot in a day. Making it safer took three months",
+          "url": "https://0dtebot.com/ai-wrote-our-trading-bot-in-a-day",
+          "source": "Hacker News",
+          "summary": "AI wrote our trading bot in a day. Making it safer took three months",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        }
+      ]
+    },
+    {
+      "name": "职业信号",
+      "items": [
+        {
+          "title": "Benchmarking 6 GUI Frameworks for AI Coding Agents",
+          "url": "https://judi.systems/shirei/blog/gui-agent-benchmark-2026-12-26/",
+          "source": "Hacker News",
+          "summary": "Benchmarking 6 GUI Frameworks for AI Coding Agents",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "Anthropic's New AI Research Data Looks Remarkably to OpenAI and Google's",
+          "url": "https://www.rameznaam.com/p/anthropics-new-ai-research-data-looks",
+          "source": "Hacker News",
+          "summary": "Anthropic's New AI Research Data Looks Remarkably to OpenAI and Google's",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        }
+      ]
+    }
+  ],
+  "degraded": true
+}
