@@ -1,0 +1,125 @@
+{
+  "overview": "模型调用暂不可用，本期保留原始条目供人工筛选。",
+  "sections": [
+    {
+      "name": "今日关键变化",
+      "items": [
+        {
+          "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+          "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+          "source": "Hacker News",
+          "summary": "Intel GPU D270: Software Ready for Evolving AI Models",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "Silicon Valley's sex parties where AI insiders indulge in",
+          "url": "https://www.dailymail.com/news/article-16354409/silicon-valley-ai-sex-parties-orgies.html",
+          "source": "Hacker News",
+          "summary": "Silicon Valley's sex parties where AI insiders indulge in",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "OpenWALDO – The First Open-Source AI Project and Community",
+          "url": "https://openwaldo.org/",
+          "source": "Hacker News",
+          "summary": "OpenWALDO – The First Open-Source AI Project and Community",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        }
+      ]
+    },
+    {
+      "name": "工程实践",
+      "items": [
+        {
+          "title": "OSAI Defense: AI You Control, Not AI That Controls You",
+          "url": "https://osaidefense.org/",
+          "source": "Hacker News",
+          "summary": "OSAI Defense: AI You Control, Not AI That Controls You",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "Hater's Guide to the AI Bubble",
+          "url": "https://www.wheresyoured.at/the-2026-haters-guide-to-the-ai-bubble/",
+          "source": "Hacker News",
+          "summary": "Hater's Guide to the AI Bubble",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "AI Agent Isn't Working for You",
+          "url": "https://www.theatlantic.com/ideas/2026/12/ai-regulation-shoppers-consumer-protections/689935/",
+          "source": "Hacker News",
+          "summary": "AI Agent Isn't Working for You",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        }
+      ]
+    },
+    {
+      "name": "学习优先级",
+      "items": [
+        {
+          "title": "Nvidia GPUs and foundation models are obsolete",
+          "url": "https://momandpop.network/posts/nvidia-is-obsolete-local-ai/",
+          "source": "Hacker News",
+          "summary": "Nvidia GPUs and foundation models are obsolete",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "Keep your AI agent working until it's done",
+          "url": "https://noteai.com/ai-agent-loop-prompt",
+          "source": "Hacker News",
+          "summary": "Keep your AI agent working until it's done",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "NSA is working with AI companies to ward off spies",
+          "url": "https://www.nextgov.com/artificial-intelligence/2026/12/nsa-teaming-ai-companies-tackle-foreign-spying-threats/417638/",
+          "source": "Hacker News",
+          "summary": "NSA is working with AI companies to ward off spies",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        }
+      ]
+    },
+    {
+      "name": "职业信号",
+      "items": [
+        {
+          "title": "How an AI and a medicinal chemist can work together",
+          "url": "https://medchemash.substack.com/p/how-an-ai-and-a-medicinal-chemist",
+          "source": "Hacker News",
+          "summary": "How an AI and a medicinal chemist can work together",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "langchain-core==1.9.7",
+          "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.7",
+          "source": "GitHub Release: langchain-ai/langchain",
+          "summary": "<p>Changes since langchain-core==1.9.6</p> <p>release(core): 1.9.7 (<a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"7293106529\" data-permission-text=\"Title is private\" data-url=\"https://github.com/langchain-ai/langchain/issues/42663\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/langchain-ai/langchain/pull/42663/hovercard\" href=\"https://github.com/langchain-ai/langchain/pull/42663\">#42663</a>)<br> fix(core): default to empty properties in <code>BaseTool.args</code> (<a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"5247900125\" data-permission-text=\"Title is private\" data-url=\"https://github.com/langchain-ai/langchain/issues/39916\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/langchain-ai/langchain/pull/39916/hovercard\" href=\"https://github.com/langchain-ai/langchain/pull/39916\">#39916</a>)<br> chore(core): add <a class=\"user-mention notranslate\" data-hovercard-type=\"user\" data-hovercard-url=\"/users/OverRide/hovercard\" data-octo-click=\"hovercard-link-click\" data-octo-dimensions=\"link_type:self\" href=\"https://github.com/OverRide\">OverRide</a> annotations (<a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"7154587237\" data-permission-text=\"Title is private\" data-url=\"https://github.com/langchain-ai/langchain/issues/42582\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/langchain-ai/langchain/pull/42582/hovercard\" href=\"https://github.com/langchain-ai/langchain/pull/42582\">#42582</a>)<br> chore(core): bump mypy to 2.5 (<a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"7120856776\" data-permission-text=\"Title is private\" data-url=\"https://github.com/langchain-ai/langchain/issues/42538\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/langchain-ai/langchain/pull/42538/hovercard\" href=\"https://github.com/langchain-ai/langchain/pull/42538\">#42538</a>)</p>",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        }
+      ]
+    }
+  ],
+  "degraded": true
+}
