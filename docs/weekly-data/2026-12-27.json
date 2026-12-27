@@ -1,0 +1,52 @@
+{
+  "overview": "模型不可用；以下仅列出已验证的候选，个性化适配度需要人工复核。",
+  "sections": [
+    {
+      "name": "本周值得安装",
+      "items": [
+        {
+          "title": "google/GNM",
+          "url": "https://github.com/google/GNM",
+          "source": "GitHub Trending",
+          "summary": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+          "why": "候选项目满足近期活跃条件，但与现有方法的具体差异仍需人工复核。",
+          "action": "先阅读 README 并运行最小示例，再决定是否纳入长期工作流。",
+          "maturity": "10,284 stars；来源：GitHub Trending",
+          "importance": 3
+        }
+      ]
+    },
+    {
+      "name": "学习与作品集",
+      "items": [
+        {
+          "title": "kalil0321/reverse-api-engineer",
+          "url": "https://github.com/kalil0321/reverse-api-engineer",
+          "source": "GitHub Trending",
+          "summary": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+          "why": "候选项目满足近期活跃条件，但与现有方法的具体差异仍需人工复核。",
+          "action": "先阅读 README 并运行最小示例，再决定是否纳入长期工作流。",
+          "maturity": "13,257 stars；来源：GitHub Trending",
+          "importance": 3
+        }
+      ]
+    },
+    {
+      "name": "值得观察",
+      "items": [
+        {
+          "title": "deepseek-ai/3FS",
+          "url": "https://github.com/deepseek-ai/3FS",
+          "source": "GitHub Trending",
+          "summary": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+          "why": "候选项目满足近期活跃条件，但与现有方法的具体差异仍需人工复核。",
+          "action": "先阅读 README 并运行最小示例，再决定是否纳入长期工作流。",
+          "maturity": "12,910 stars；来源：GitHub Trending",
+          "importance": 3
+        }
+      ]
+    }
+  ],
+  "degraded": true,
+  "report_type": "project_scout"
+}
