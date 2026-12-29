@@ -1,0 +1,125 @@
+{
+  "overview": "模型调用暂不可用，本期保留原始条目供人工筛选。",
+  "sections": [
+    {
+      "name": "今日关键变化",
+      "items": [
+        {
+          "title": "Show HN: Japan AI List, an Automatic Tracker and Directory of Japan's AI Market",
+          "url": "https://www.japanailist.com/",
+          "source": "Hacker News",
+          "summary": "Show HN: Japan AI List, an Automatic Tracker and Directory of Japan's AI Market",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "Sunday Tokens a collection small playable web experiments built with leftover AI",
+          "url": "https://sundaytokens.com",
+          "source": "Hacker News",
+          "summary": "Sunday Tokens a collection small playable web experiments built with leftover AI",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "Quack has an AI companion now, Quackie",
+          "url": "https://quackeditor.com/extensions/quack.quackie/",
+          "source": "Hacker News",
+          "summary": "Quack has an AI companion now, Quackie",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        }
+      ]
+    },
+    {
+      "name": "工程实践",
+      "items": [
+        {
+          "title": "AI Is Making Everything Sound the Same",
+          "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
+          "source": "Hacker News",
+          "summary": "AI Is Making Everything Sound the Same",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "Will Nvidia's Rubin accelerate the AI compute buildout?",
+          "url": "https://epoch.ai/latest/nvidia-rubin-ai-compute-buildout",
+          "source": "Hacker News",
+          "summary": "Will Nvidia's Rubin accelerate the AI compute buildout?",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "Intel'd Lip-Bu Tan Reveals US$2.2B AI GPU Commitment",
+          "url": "https://www.digitimes.com/news/a20261222PD227/intel-ceo-market-production-nvidia.html",
+          "source": "Hacker News",
+          "summary": "Intel'd Lip-Bu Tan Reveals US$2.2B AI GPU Commitment",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        }
+      ]
+    },
+    {
+      "name": "学习优先级",
+      "items": [
+        {
+          "title": "langgraph-checkpoint-postgres==3.3.1",
+          "url": "https://github.com/langchain-ai/langgraph/releases/tag/checkpointpostgres%3D%3D3.3.1",
+          "source": "GitHub Release: langchain-ai/langgraph",
+          "summary": "<p>Changes since checkpointpostgres==3.3.0</p> <ul> <li>release(checkpoint-postgres): 3.3.1 (<a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"7350506659\" data-permission-text=\"Title is private\" data-url=\"https://github.com/langchain-ai/langgraph/issues/10353\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/langchain-ai/langgraph/pull/10353/hovercard\" href=\"https://github.com/langchain-ai/langgraph/pull/10353\">#10353</a>)</li> <li>feat(checkpoint-postgres): prune threads that use a DeltaChannel (<a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"7348705234\" data-permission-text=\"Title is private\" data-url=\"https://github.com/langchain-ai/langgraph/issues/10351\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/langchain-ai/langgraph/pull/10351/hovercard\" href=\"https://github.com/langchain-ai/langgraph/pull/10351\">#10351</a>)</li> <li>release(checkpoint): 4.4.2, langgraph 1.3.6 (<a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"7193130552\" data-permission-text=\"Title is private\" data-url=\"https://github.com/langchain-ai/langgraph/issues/10290\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/langchain-ai/langgraph/pull/10290/hovercard\" href=\"https://github.com/langchain-ai/langgraph/pull/10290\">#10290</a>)</li> <li>release(checkpoint): 4.4.1 (<a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"7058055616\" data-permission-text=\"Title is private\" data-url=\"https://github.com/langchain-ai/langgraph/issues/10207\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/langchain-ai/langgraph/pull/10207/hovercard\" href=\"https://github.com/langchain-ai/langgraph/pull/10207\">#10207</a>)</li> <li>release(checkpoint): 4.4.0, checkpoint-conformance 0.0.3 (<a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6950309969\" data-permission-text=\"Title is private\" data-url=\"https://github.com/langchain-ai/langgraph/issues/10136\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/langchain-ai/langgraph/pull/10136/hovercard\" href=\"https://github.com/langchain-ai/langgraph/pull/10136\">#10136</a>)</li> <li>chore(checkpoint-postgres): bump httpx2 from 2.3.0 to 2.12.0 in /libs/checkpoint-postgres (<a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6958176373\" data-permission-text=\"Title is private\" data-url=\"https://github.com/langchain-ai/langgraph/issues/10143\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/langchain-ai/langgraph/pull/10143/hovercard\" href=\"https://github.com/langchain-ai/langgraph/pull/10143\">#10143</a>)</li> <li>chore(deps): bump langsmith to 0.16.12 to drop orjson from the locks (<a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6933760342\" data-permission-text=\"Title is private\" data-url=\"https://github.com/langchain-ai/langgraph/issues/10116\" data-hovercard-type=\"pull_request\" data-hovercard-url=\"/langchain-ai/langgraph/pull/10116/hovercard\" href=\"https://github.com/langchain-ai/langgraph/pull/10116\">#10116</a>)</li> </ul>",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "AI Agents Complicate the Lives of Human Customer Support Staff",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-28/ai-agents-complicate-the-lives-of-human-customer-support-staff",
+          "source": "Hacker News",
+          "summary": "AI Agents Complicate the Lives of Human Customer Support Staff",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "Can America beat China in open AI models?",
+          "url": "https://www.economist.com/business/2026/12/27/can-america-beat-china-in-open-ai-models",
+          "source": "Hacker News",
+          "summary": "Can America beat China in open AI models?",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        }
+      ]
+    },
+    {
+      "name": "职业信号",
+      "items": [
+        {
+          "title": "Show HN: Bringing AAA-style HTN and Utility AI to a 20-year-old WoW emulator",
+          "url": "https://github.com/HearthCraft-Dev/hearthcraft",
+          "source": "Hacker News",
+          "summary": "Show HN: Bringing AAA-style HTN and Utility AI to a 20-year-old WoW emulator",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "The day mathematics changed: the AI crisis [video]",
+          "url": "https://www.youtube.com/watch?v=gnOr9TbViPk",
+          "source": "Hacker News",
+          "summary": "The day mathematics changed: the AI crisis [video]",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        }
+      ]
+    }
+  ],
+  "degraded": true
+}
