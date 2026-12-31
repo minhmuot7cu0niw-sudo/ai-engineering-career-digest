@@ -1,0 +1,125 @@
+{
+  "overview": "模型调用暂不可用，本期保留原始条目供人工筛选。",
+  "sections": [
+    {
+      "name": "今日关键变化",
+      "items": [
+        {
+          "title": "Recursive game decision-making, moral dilemmas, and AI that learns how you think",
+          "url": "https://sekor.eu.org/vibe-ml/",
+          "source": "Hacker News",
+          "summary": "Recursive game decision-making, moral dilemmas, and AI that learns how you think",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "Show HN: Realdetector MCP – Reality check and injection firewall for AI agents",
+          "url": "https://realdetector.ai/agents",
+          "source": "Hacker News",
+          "summary": "Show HN: Realdetector MCP – Reality check and injection firewall for AI agents",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "AI Security Tool",
+          "url": "https://grrrds.com/",
+          "source": "Hacker News",
+          "summary": "AI Security Tool",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        }
+      ]
+    },
+    {
+      "name": "工程实践",
+      "items": [
+        {
+          "title": "Can you please stop selling me AI wrapper apps",
+          "url": "https://medium.com/@adminos/can-you-please-stop-selling-me-ai-wrapper-apps-52f432af11bb",
+          "source": "Hacker News",
+          "summary": "Can you please stop selling me AI wrapper apps",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "Prize-winning Australian writer accused of wholesale use of generative AI",
+          "url": "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai",
+          "source": "Hacker News",
+          "summary": "Prize-winning Australian writer accused of wholesale use of generative AI",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "Show HN: Cross-timezone airport transfer deadline checker and bag rules",
+          "url": "https://roboride.cc/airport-transfer-deadline",
+          "source": "Hacker News",
+          "summary": "Show HN: Cross-timezone airport transfer deadline checker and bag rules",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        }
+      ]
+    },
+    {
+      "name": "学习优先级",
+      "items": [
+        {
+          "title": "Show HN: Prometheus.md – bring Robert Anton Wilson's eight circuits to AI agents",
+          "url": "https://github.com/eliyastein/prometheus.md",
+          "source": "Hacker News",
+          "summary": "Show HN: Prometheus.md – bring Robert Anton Wilson's eight circuits to AI agents",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "Three counter-intuitive failures in production speech-to-text",
+          "url": "https://vomo.ai/research/production-multilingual-stt-pitfalls",
+          "source": "Hacker News",
+          "summary": "Three counter-intuitive failures in production speech-to-text",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "Running local AI models on my M1 MacBook Air",
+          "url": "https://sashko.dev/local-ai-macbook-air/",
+          "source": "Hacker News",
+          "summary": "Running local AI models on my M1 MacBook Air",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        }
+      ]
+    },
+    {
+      "name": "职业信号",
+      "items": [
+        {
+          "title": "Show HN: Sgyal – Local AI for Mac/Linux with a scanner for Claude trackers",
+          "url": "https://sgyal.ai/",
+          "source": "Hacker News",
+          "summary": "Show HN: Sgyal – Local AI for Mac/Linux with a scanner for Claude trackers",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        },
+        {
+          "title": "Enforcing read-only AI code reviewers on Linux with bubblewrap and frozen Git",
+          "url": "https://gitverdict.dev/notes/bubblewrap-ai-review/",
+          "source": "Hacker News",
+          "summary": "Enforcing read-only AI code reviewers on Linux with bubblewrap and frozen Git",
+          "why": "该条目来自已配置的 AI 工程信息源，值得快速判断是否与你当前学习方向相关。",
+          "action": "打开原文，确认是否值得加入本周学习清单。",
+          "importance": 3
+        }
+      ]
+    }
+  ],
+  "degraded": true
+}
